@@ -1,0 +1,72 @@
+
+/* Element selector */
+body {
+    background-color: darksalmon;
+}
+
+/* Class selector */
+.head {
+    color: darkblue;
+}
+
+/* ID selector */
+#bglime {
+    background-color: lightgreen;
+}
+
+/* Descendant selector */
+#bglime span {
+    color: red;
+}
+
+/* Heading sizes */
+h1 {
+    font-size: 26px;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+/* Paragraph element selector */
+p {
+    color: white;
+    font-size: 24px;
+}
+
+/* Paragraph ID selector */
+#para {
+    color: green;
+    font-size: 18px;
+}
+
+/* Style the word paragraph */
+p span {
+    color: black;
+    font-size: 28px;
+}
+
+/* Unordered list */
+ul {
+    color: white;
+}
+
+/* Attribute selectors */
+a[href="https://upskillmafia.com"] {
+    background-color: yellow;
+    color: green;
+}
+
+a[href="https://www.google.com"] {
+    background-color: blue;
+    color: purple;
+}
+
+/* Pseudo-class selectors */
+ol li:nth-child(2) {
+    color: blue;
+}
+
+ol li:nth-child(3) {
+    color: red;
+}
